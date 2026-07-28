@@ -15,7 +15,7 @@
 
 **Spec source:** [`docs/superpowers/specs/2026-05-10-spec-1-data-input-ux-design.md`](../specs/2026-05-10-spec-1-data-input-ux-design.md)
 
-**Workflow per task:** `git checkout -b <branch> origin/main` → 코드 → 테스트 → commit → push → `gh pr create` → `gh pr merge --auto --squash`. 매 task 별 PR.
+**Workflow per task:** `git checkout -b <branch> origin/main` → 코드 → 테스트 → commit → push → `gh pr create` 까지. 머지는 소유자가 직접(2026-07-28 정책). 매 task 별 PR.
 
 ---
 
@@ -128,7 +128,7 @@
   git commit -m "chore(deps): OpenDartReader 추가 + .env.example 안내"
   git push -u origin feature/hackathon/m9-deps
   gh pr create --base main --title "[chore] M9 의존성 — OpenDartReader 추가" --body "Spec-1 빌드타임에 사용. 런타임 영향 없음. .env.example 추가."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -286,7 +286,7 @@
   git commit -m "feat(build): KR 종목 마스터 빌드 스크립트 (KOSPI+KOSDAQ pykrx)"
   git push -u origin feature/hackathon/ticker-master-kr
   gh pr create --base main --title "[feat] M9 ticker_master KR 빌드" --body "Spec-1 Task 2 — pykrx로 KOSPI+KOSDAQ 전 종목 SQLite 빌드. 산출물(.sqlite)은 후속 task에서 커밋."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -426,7 +426,7 @@
   git commit -m "feat(build): US 화이트리스트 + DART 보강 + 산출물 커밋"
   git push -u origin feature/hackathon/ticker-master-enrich
   gh pr create --base main --title "[feat] M9 ticker_master 보강 — US + DART 메타" --body "Spec-1 Task 3 — US 화이트리스트 10종 + DART로 시총/결산월/업종 보강. ticker_master.sqlite 산출물 커밋(약 X MB)."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -530,7 +530,7 @@
   git commit -m "feat(pipeline): ticker_master 런타임 인터페이스 (search/get_by_ticker)"
   git push -u origin feature/hackathon/ticker-master-runtime
   gh pr create --base main --title "[feat] M9 ticker_master 런타임 조회" --body "Spec-1 Task 4 — SQLite 기반 자동완성 검색·단건 조회."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -655,7 +655,7 @@
   git commit -m "feat(utils): price_provider — pykrx/yfinance 통합 + 5분 ttl 캐시"
   git push -u origin feature/hackathon/price-provider
   gh pr create --base main --title "[feat] M9 price_provider 어댑터" --body "Spec-1 Task 5 — KR=pykrx, US=yfinance, 5분 캐시, 실패 시 fallback."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -794,7 +794,7 @@
   git commit -m "feat(samples): kr_basic + trades 샘플 빌더 구현 + 산출물"
   git push -u origin feature/hackathon/sample-builders
   gh pr create --base main --title "[feat] M9 샘플 3종 정상화 — kr_basic + trades 빌더" --body "Spec-1 Task 6 — 사이드바 샘플 옵션 3개 모두 동작. 깨진 옵션 제거."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -904,7 +904,7 @@
   git commit -m "feat(parser): ParseResult dataclass + broker preset 인식 결과 노출"
   git push -u origin feature/hackathon/parser-preset-meta
   gh pr create --base main --title "[feat] M9 parser ParseResult 메타" --body "Spec-1 Task 7 — broker preset 매칭 결과를 ParseResult.matched_preset 으로 반환."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -997,7 +997,7 @@
   git commit -m "feat(ui): upload_guide + preset_indicator 컴포넌트"
   git push -u origin feature/hackathon/upload-guide-preset
   gh pr create --base main --title "[feat] M9 업로드 가이드 + preset 인식 카드" --body "Spec-1 Task 8 — 사이드바 가이드 expander + preset 결과 카드. 다음 task에서 sidebar 통합."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -1150,7 +1150,7 @@
   git commit -m "feat(ui): manual_entry — 자동완성 + 가격 자동조회 + 누적 입력"
   git push -u origin feature/hackathon/manual-entry
   gh pr create --base main --title "[feat] M9 종목 직접 입력 폼" --body "Spec-1 Task 9 — ticker_master 자동완성 + price_provider 자동가격."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -1239,7 +1239,7 @@
   git commit -m "feat(ui): sidebar 입력 모드 라디오 통합 (업로드/샘플/직접입력)"
   git push -u origin feature/hackathon/sidebar-integration
   gh pr create --base main --title "[feat] M9 사이드바 입력 모드 통합" --body "Spec-1 Task 10 — 3가지 입력 채널을 라디오로 통합 + preset 카드 노출."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---
@@ -1316,7 +1316,7 @@
   git commit -m "docs(readme): M9 섹션 추가 + smoke E2E 보강"
   git push -u origin feature/hackathon/m9-readme-smoke
   gh pr create --base main --title "[docs] M9 README + smoke 보강" --body "Spec-1 Task 11 — Spec-1 완료 안내 + 3개 입력 경로 smoke 검증."
-  gh pr merge --auto --squash
+  # (머지 금지) PR 생성 후 정지 — 소유자가 GitHub 웹에서 Squash and Merge
   ```
 
 ---

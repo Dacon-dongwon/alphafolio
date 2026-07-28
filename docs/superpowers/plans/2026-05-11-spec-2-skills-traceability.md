@@ -15,7 +15,7 @@
 
 **Spec source:** [`docs/superpowers/specs/2026-05-10-spec-2-skills-traceability-design.md`](../specs/2026-05-10-spec-2-skills-traceability-design.md)
 
-**Workflow per task:** `git fetch origin && git checkout -b <branch> origin/main` → 코드 → 테스트 → commit → push → `gh pr create` → `gh pr merge --auto --squash`. 매 task 별 PR. (CLAUDE.md / skills/git-workflow 규칙 준수)
+**Workflow per task:** `git fetch origin && git checkout -b <branch> origin/main` → 코드 → 테스트 → commit → push → `gh pr create` 까지. 머지는 소유자가 직접(2026-07-28 정책). 매 task 별 PR. (CLAUDE.md / skills/git-workflow 규칙 준수)
 
 **Hybrid model 전략:**
 - Plan/설계 검토 = Opus
