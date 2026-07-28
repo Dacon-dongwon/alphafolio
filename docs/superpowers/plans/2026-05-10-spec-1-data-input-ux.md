@@ -1,5 +1,10 @@
 # Spec-1 데이터 입력 UX 통합 — Implementation Plan
 
+> **⚠️ 2026-07-28 — 이 계획서의 `gh pr merge --auto --squash` 지시는 폐기되었습니다.**
+> GitHub 계정 정지를 계기로 자동 머지를 전면 폐기했습니다. 에이전트의 종점은 **PR 생성**이며,
+> 머지는 소유자가 GitHub 웹에서 직접 수행합니다. 현행 규칙 정본은 [AGENTS.md](../../../AGENTS.md)입니다.
+> 아래 본문은 2026-05 시점의 실행 기록으로만 읽으십시오.
+
 > **For agentic workers:** REQUIRED SUB-SKILL — Use `superpowers:subagent-driven-development` (recommended) or `superpowers:executing-plans` to implement task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** 평가자가 어떤 시연 시나리오를 선택해도 100% 동작하는 데이터 입력 표면을 통합한다 — 샘플 3종 정상화, 업로드 가이드, 종목 직접 입력, broker preset 자동 인식.

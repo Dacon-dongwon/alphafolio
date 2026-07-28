@@ -1,5 +1,10 @@
 # Spec-3 종목 상세 강화 + 재무·공시·가격 탭 — Implementation Plan
 
+> **⚠️ 2026-07-28 — 이 계획서의 `gh pr merge --auto --squash` 지시는 폐기되었습니다.**
+> GitHub 계정 정지를 계기로 자동 머지를 전면 폐기했습니다. 에이전트의 종점은 **PR 생성**이며,
+> 머지는 소유자가 GitHub 웹에서 직접 수행합니다. 현행 규칙 정본은 [AGENTS.md](../../../AGENTS.md)입니다.
+> 아래 본문은 2026-05 시점의 실행 기록으로만 읽으십시오.
+
 > **For agentic workers:** REQUIRED SUB-SKILL — `superpowers:subagent-driven-development` 또는 `superpowers:executing-plans` 를 사용해 task-by-task 진행. Steps 는 checkbox(`- [ ]`)로 추적.
 
 **Goal:** `pages/4_📋_종목상세.py` 를 4탭(재무·공시·가격·한 줄 진단)으로 확장하고, KR=OpenDartReader / US=yfinance 기반 펀더멘털·공시·뉴스 데이터를 빌드타임 캐시(json.gz)로 시연. 신규 skill 2종(`fundamental-metrics`, `disclosure-anomaly`)으로 Skills.md 설계 25점 보강.
