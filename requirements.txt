@@ -6,7 +6,7 @@ requests>=2.31.0
 pyyaml>=6.0.1
 chardet>=5.2.0
 openpyxl>=3.1.0
-fpdf2>=2.7.0
+fpdf2>=2.8.7
 pytest>=7.4.0
 
 # 빌드타임 전용 (배포 환경엔 불필요하지만 단일 requirements로 통일)
