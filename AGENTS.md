@@ -11,8 +11,16 @@
 4. PR을 만든 뒤 `CI / gate`, `PR Policy / gate`, `Dependency Review / gate`를 통과합니다.
 5. Solo 모드는 승인 0명이지만 PR과 최종 diff 확인은 생략하지 않습니다.
 
-`main` 직접 push와 강제 push는 금지합니다. 병합은 GitHub native squash merge를
-기본으로 하며, 한 작업이 끝나면 `dev/dashboard/`를 기록하고 멈춥니다.
+`main` 직접 push와 강제 push는 금지합니다. 한 작업이 끝나면 `dev/dashboard/`를
+기록하고 멈춥니다.
+
+> **⚠️ 2026-07-28 정책 변경 — 에이전트 머지 금지**
+> 기존 GitHub 계정 정지(사유 미명시)를 계기로, 자동화 남용으로 오인될 소지를
+> 선제 제거했습니다. 종전의 "병합은 GitHub native squash merge를 기본으로 한다"는
+> **폐기**합니다. **에이전트는 어떤 경우에도 머지하지 않습니다** — `gh pr merge`는
+> `--auto`·`--admin`·`--squash` 포함 전부 금지입니다. 필수 gate 통과를 확인한 뒤
+> 소유자가 GitHub 웹에서 **Squash and Merge**로 직접 수행합니다. CI 워크플로는
+> 유지하고, `dependabot.yml`(봇 PR 자동 생성)은 제거했습니다.
 
 ## 필수 검증
 
